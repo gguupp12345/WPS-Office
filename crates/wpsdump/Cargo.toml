@@ -1,0 +1,15 @@
+[package]
+name = "wpsdump"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[[bin]]
+name = "wpsdump"
+path = "src/main.rs"
+
+[dependencies]
+cfb-reader = { path = "../cfb" }
+msdoc-text = { path = "../doc" }
+biff8 = { path = "../xls" }
+msppt = { path = "../ppt" }
